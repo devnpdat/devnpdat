@@ -18,6 +18,7 @@
 
 | | |
 |---|---|
+| [cc-desk](https://github.com/devnpdat/cc-desk) | Web UI to drive Claude Code from desktop and phone: live runs, approvals, background watches, plan → code → review → MR pipelines, evals, MCP server |
 | [kiro-claude-cursor](https://devnpdat.github.io/kiro-claude-cursor/) | 5W1H comparison of Claude Code, Kiro and Cursor for day-to-day dev work |
 
 **Writing** (Vietnamese)
