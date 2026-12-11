@@ -19,6 +19,8 @@
 | | |
 |---|---|
 | [cc-desk](https://github.com/devnpdat/cc-desk) | Web UI to drive Claude Code from desktop and phone: live runs, approvals, background watches, plan → code → review → MR pipelines, evals, MCP server |
+| [claude-code-skills](https://github.com/devnpdat/claude-code-skills) | Reusable Claude Code skills — task triage, agent lead, pre-review gate — with trigger evals in CI |
+| [dotnet-ai-starter](https://github.com/devnpdat/dotnet-ai-starter) | ASP.NET Core minimal API template for AI coding agents: tests-first, AGENTS.md/CLAUDE.md, strict CI |
 | [kiro-claude-cursor](https://devnpdat.github.io/kiro-claude-cursor/) | 5W1H comparison of Claude Code, Kiro and Cursor for day-to-day dev work |
 
 **Writing** (Vietnamese)
